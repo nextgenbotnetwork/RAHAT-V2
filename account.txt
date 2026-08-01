@@ -14,7 +14,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1818659762.17243,
+        "expirationDate": 1820108298.421631,
         "hostOnly": false,
         "httpOnly": true,
         "name": "datr",
@@ -27,7 +27,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1792716824.050389,
+        "expirationDate": 1793324830.4852,
         "hostOnly": false,
         "httpOnly": true,
         "name": "fr",
@@ -36,11 +36,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "1dc21y301WGYMpQHt.AWdj6XBcenLS5LdNavNA5EzrMnILk0xj5gDrcQPbUUm-EJXZvAs.BqOW34..AAA.0.0.BqZAkW.AWcUEtN5QYn6q1m1r0b-171svvs"
+        "value": "1dc21y301WGYMpQHt.AWfjpnwQDmfZI0MU01yvH5LwN5__9iW7urQZ_4sEJuQoRs274HQ.BqOW34..AAA.0.0.BqbVAf.AWe4HmjJyGSHLARNZmOaarbuorc"
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1790124826,
+        "expirationDate": 1790732298,
         "hostOnly": false,
         "httpOnly": false,
         "name": "vpd",
@@ -49,7 +49,7 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "v1%3B671x384x1.875"
+        "value": "v1%3B847x450x1.600000023841858"
     },
     {
         "domain": ".facebook.com",
@@ -66,7 +66,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1816476826,
+        "expirationDate": 1817084298,
         "hostOnly": false,
         "httpOnly": false,
         "name": "fbl_st",
@@ -75,11 +75,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "101628658%3BT%3A29749013"
+        "value": "100418530%3BT%3A29759138"
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1785545624.051146,
+        "expirationDate": 1786153093.485595,
         "hostOnly": false,
         "httpOnly": false,
         "name": "locale",
@@ -89,18 +89,6 @@
         "session": false,
         "storeId": null,
         "value": "en_US"
-    },
-    {
-        "domain": ".facebook.com",
-        "hostOnly": false,
-        "httpOnly": false,
-        "name": "m_pixel_ratio",
-        "path": "/",
-        "sameSite": null,
-        "secure": true,
-        "session": true,
-        "storeId": null,
-        "value": "1.875"
     },
     {
         "domain": ".facebook.com",
@@ -117,7 +105,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1819500824.051395,
+        "expirationDate": 1820108293.486066,
         "hostOnly": false,
         "httpOnly": true,
         "name": "pas",
@@ -156,19 +144,7 @@
     },
     {
         "domain": ".facebook.com",
-        "hostOnly": false,
-        "httpOnly": false,
-        "name": "wd",
-        "path": "/",
-        "sameSite": null,
-        "secure": true,
-        "session": true,
-        "storeId": null,
-        "value": "385x854"
-    },
-    {
-        "domain": ".facebook.com",
-        "expirationDate": 1792716831,
+        "expirationDate": 1793324305,
         "hostOnly": false,
         "httpOnly": false,
         "name": "wl_cbv",
@@ -177,6 +153,6 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "v2%3Bclient_version%3A3227%3Btimestamp%3A1784940823"
+        "value": "v2%3Bclient_version%3A3234%3Btimestamp%3A1785548294"
     }
 ]
